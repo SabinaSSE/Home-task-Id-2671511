@@ -61,7 +61,7 @@ A sixth, malicious client claims an average data size and sends 127 for every cl
 - All parties run in one notebook, and this code has not been security audited.
 
 ## Reproduction
-1. Open `zkp_ot_federated.ipynb` in Google Colab.
+1. Open `Assignment_03.ipynb` in Google Colab.
 2. Run `!pip install gmpy2`.
 3. Choose Runtime, then Run all. The two proof runs take about 20 minutes each.
 4. Plots and `metrics.csv` are saved in `results/`.
