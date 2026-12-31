@@ -1,0 +1,8 @@
+,Plain (no attack),Plain (attacked),ZKP (attacked),ZKP+OT (attacked)
+accuracy,0.8809,0.8073,0.8809,0.8809
+macro_precision,0.577,0.5143,0.577,0.577
+macro_recall,0.3707,0.428,0.3707,0.3707
+macro_f1,0.3894,0.3565,0.3894,0.3894
+weighted_precision,0.8442,0.8564,0.8442,0.8442
+weighted_recall,0.8809,0.8073,0.8809,0.8809
+weighted_f1,0.8373,0.8069,0.8373,0.8373
