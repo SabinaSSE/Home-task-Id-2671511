@@ -19,6 +19,7 @@ A prototype of federated ECG beat classification with norm-bound proofs on clien
 
 ## Threat tested
 A sixth, malicious client claims an average data size and sends 127 for every class F parameter (squared norm 774,192).
+An earlier random-noise attack is also in the notebook. It had little effect on the scores, so the targeted attack is reported here.
 
 ## Results (round 20, test set)
 
