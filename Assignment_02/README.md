@@ -40,7 +40,7 @@ Each simulated hospital trains on its own ECG beats and shares only model weight
 ## Plots
 ![Accuracy](results/Accuracy.png)
 ![Macro F1](results/Macro%20F1.png)
-![Confusion matrix IID](resultscm_IID.png)
+![Confusion matrix IID](results/cm_IID.png)
 ![Confusion matrix Non-IID](results/cm_Non-IID.png)
 
 ## Discussion
